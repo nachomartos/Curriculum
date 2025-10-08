@@ -1,0 +1,18 @@
+h1{
+    color: red;
+    text-align: center;
+}
+
+#foto{
+    margin-left: 750px;
+    margin-bottom: 50px;
+}
+
+h2{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.fondo{
+    background-color: turquoise;
+    margin-right: 88rem;
+}
