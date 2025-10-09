@@ -1,11 +1,13 @@
 h1{
     color: red;
     text-align: center;
+
 }
 
-#foto{
+#foto img{
     margin-left: 750px;
     margin-bottom: 50px;
+    border-radius: 50px;
 }
 
 h2{
@@ -15,4 +17,8 @@ h2{
 .fondo{
     background-color: turquoise;
     margin-right: 88rem;
+}
+
+.columna{
+    column-count: 2;
 }
